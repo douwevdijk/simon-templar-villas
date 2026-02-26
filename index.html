@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simon Templar Villas | Pantai Lima, Bali</title>
+    <meta name="description" content="Three villas hidden in plain sight near the heart of Pererenan, Bali. Concrete and calm. Leather and linen. Ironwood everywhere." />
+    <meta name="keywords" content="Simon Templar, villas, Bali, Pantai Lima, Pererenan, luxury villa, boutique stay, brutalist architecture, ironwood, private pool" />
+    <meta name="author" content="Simon Templar Villas" />
+    <meta name="theme-color" content="#0A0F0A" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://simon-templar-villas.web.app" />
+    <meta property="og:title" content="Simon Templar Villas | Pantai Lima, Bali" />
+    <meta property="og:description" content="Three villas hidden in plain sight near the heart of Pererenan, Bali. Concrete and calm. Leather and linen. Ironwood everywhere." />
+    <meta property="og:image" content="https://simon-templar-villas.web.app/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Simon Templar Villas — ST monogram in gold on dark background" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Simon Templar Villas" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Simon Templar Villas | Pantai Lima, Bali" />
+    <meta name="twitter:description" content="Three villas hidden in plain sight near the heart of Pererenan. Brutalist, but gentle. Urban, but wild." />
+    <meta name="twitter:image" content="https://simon-templar-villas.web.app/og-image.png" />
+
+    <!-- Favicon from monogram -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet" />
+    <style>
+      html.lenis { height: auto; }
+      .lenis.lenis-smooth { scroll-behavior: auto; }
+      .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+      .lenis.lenis-stopped { overflow: hidden; }
+      .lenis.lenis-scrolling iframe { pointer-events: none; }
+
+      body {
+        font-family: "Cormorant Garamond", serif;
+        background-color: #0A0F0A;
+        color: #E8E4DC;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overflow-x: hidden;
+        margin: 0;
+        width: 100%;
+      }
+
+      h1, h2, h3, h4, .font-display {
+        font-family: "Cinzel", serif;
+      }
+
+      .bg-noise {
+        position: fixed;
+        top: 0; left: 0;
+        width: 100vw; height: 100vh;
+        pointer-events: none;
+        z-index: 50;
+        opacity: 0.04;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+      }
+
+      .nav-link::after {
+        content: "";
+        display: block;
+        width: 0;
+        height: 1px;
+        background: #C9A84C;
+        transition: width 0.3s;
+      }
+      .nav-link:hover::after { width: 100%; }
+
+      ::selection { background: #C9A84C; color: #000; }
+    </style>
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.3.0/mapbox-gl.css" rel="stylesheet" />
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <div class="bg-noise"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
